@@ -1,0 +1,10 @@
+type Query{
+    allOrder:[Order]
+    getOrder(id:String):Order
+}
+
+type Order {
+    orderId:ID!
+    userId:String!
+    amount:Float!
+}
